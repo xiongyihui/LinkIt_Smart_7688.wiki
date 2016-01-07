@@ -33,6 +33,5 @@
     ```make -j8 V=s```
 
 ## Bugs
-1. if failed to build libmraa - `node_modules/mraa/*`, comment the line of `feeds/packages/libs/libmraa/Makefile`
-2. if failed to build libupm - `swig has no such option: -javascript, -node`, it's cmake found the wrong swig, remove `swig2.0` from `staging_dir/host/share/cmake-2.8/Modules/FindSWIG.cmake`
+1. if failed to build libupm - `swig has no such option: -javascript, -node`, it's cmake found the wrong swig, remove `swig2.0` from `staging_dir/host/share/cmake-2.8/Modules/FindSWIG.cmake`
 3. if failed to fetch ca-certificates-*, manually download ca-certificates-* and put it into `dl` directory
