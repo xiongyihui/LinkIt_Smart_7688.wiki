@@ -9,11 +9,11 @@ opkg install gst1-plugins-ugly
 
 ## Play mp3
 ```
- gst-launch-1.0 filesrc location=/Media/SD-P1/december.mp3 ! mad ! alsasink
+ gst-launch-1.0 filesrc location=/path/to/music.mp3 ! mad ! alsasink
 ```
 
 If you have more than one sound ouputs, try:
 
 ```
-gst-launch-1.0 filesrc location=/Media/SD-P1/december.mp3 ! mad ! alsasink device=plughw:1,0
+gst-launch-1.0 filesrc location=/path/to/music.mp3 ! mad ! alsasink device=plughw:1,0
 ```
